@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0-alpha.1",
+  "min_version": "0.1.0",
+  "updated_at": "2027-01-01",
+  "channel": "alpha",
+  "notes": "首个内部测试版：浮山湾夜景场景 + 竖屏开场演出 + 烟花系统 + 音效。",
+  "apk": {
+    "gitee": "https://gitee.com/L1NGQwQ/LingVE/releases/download/v0.1.0-alpha.1/LingVE-0.1.0-alpha.1.apk",
+    "github": "https://github.com/xpnp666/LingVE/releases/download/v0.1.0-alpha.1/LingVE-0.1.0-alpha.1.apk"
+  }
+}

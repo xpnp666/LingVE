@@ -1,0 +1,16 @@
+# UE generated
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/BatchFiles/
+Packaging/
+.vs/
+*.code-workspace
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.log
+Thumbs.db
